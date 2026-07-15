@@ -3,16 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon"  href="./src/assets/images/icons8-game-controller-isometric-color-96.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>torneosfg-quito</title>
   </head>
   <body>
-    <!--NAV BAR-->
-<nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b border-default">
+    <!--Barra de navegacion Flowbite-->
+<nav class="bg-gradient-to-r from-teal-200 to-teal-500 fixed w-full z-20 top-0 start-0 border-b border-default">
   <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
     <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
-        <img src="https://flowbite.com/docs/images/logo.svg" class="h-7" alt="Flowbite Logo" />
-        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Flowbite</span>
+        <img src="/images/pacman-svgrepo-com.svg" class="h-7" alt="Logo Torneos FG-Quito" />
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap text-purple-950">Torneos FG-Quito</span>
     </a>
     <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
         <span class="sr-only">Open main menu</span>
@@ -21,7 +24,7 @@
     <div class="hidden w-full md:block md:w-auto" id="navbar-default">
       <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
         <li>
-          <a href="#" class="block py-2 px-3 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Inicio</a>
+          <a href="#" class="block py-2 px-3 text-purple-900 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Inicio</a>
         </li>
         <li>
           <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Acerca de</a>
@@ -39,8 +42,16 @@
     </div>
   </div>
 </nav>
-<div>
-</div>
+<!--Imagen de fondo al centro-->
+    <div class="w-full bg-center bg-cover h-[38rem]" style="background-image: url(https://a.espncdn.com/photo/2018/0918/r433164_2_1296x729_16-9.jpg);">
+        <div class="flex items-center justify-center w-full h-full bg-gray-900/40">
+            <div class="text-center">
+                <h1 class="text-3xl font-bold text-white lg:text-4xl">Compite y midete frente a  <span class="text-blue-600">los mejores</span> en Quito</h1>
+                <button class="w-full px-5 py-2 mt-4 text-sm font-medium text-white capitalize transition-colors duration-300 transform bg-gradient-to-r from-teal-200 to-teal-500 rounded-md lg:w-auto hover:bg-blue-500 focus:outline-none focus:bg-blue-500">Inscribete</button>
+            </div>
+        </div>
+    </div>
+
     <script type="module" src="./src/js/main.js"></script>
   </body>
 </html>
